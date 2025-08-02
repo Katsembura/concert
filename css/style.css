@@ -1,0 +1,97 @@
+* {
+    margin: 0 auto;
+}
+
+body {
+    background-color: black;
+}
+
+h1 {
+    font-size: 79px;
+    color: #8bd876;
+    font-weight: 400;
+    font-family: "Overpass";
+    text-align: left;
+}
+
+h3 {
+    color: #8bd876;
+}
+
+a {
+    text-decoration: none;
+    border: #8bd876;
+    border-radius: 50px;
+}
+
+ul {
+    list-style: none;
+}
+
+figcaption {
+    background-color: #8bd976;
+}
+
+header {
+    display: flex;
+}
+
+header p {
+    font-size: 14px;
+    line-height: 19px;
+    color: #e5e5e5;
+    font-weight: 300;
+    font-family: "Overpass";
+    text-align: left;
+}
+
+.concerts li {
+    font-size: 35px;
+    color: #8bd976;
+    font-weight: 400;
+    font-family: "Overpass";
+    text-align: left;
+}
+
+.tour {
+    background-color: #8bd976;
+}
+
+.news {
+    background-color: #8bd976;
+}
+
+.artist{
+    display: flex;
+}
+
+.artist h2 {
+    font-size: 79px;
+    color: #8bd876;
+    font-weight: 400;
+    font-family: "Overpass";
+    text-align: left;
+}
+
+.artist p {
+    font-size: 14px;
+    line-height: 19px;
+    color: #e5e5e5;
+    font-weight: 300;
+    font-family: "Overpass";
+    text-align: left;
+}
+
+.data {
+    background-color: #8bd976;
+}
+
+.wrapper {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+footer {
+    display: flex;
+    background-color: #8bd976;
+}
